@@ -1,0 +1,118 @@
+[
+  {
+    "id": "breakfast-01",
+    "mealType": "Breakfast",
+    "category": "Omnivore",
+    "name": "Avocado Toast with Eggs",
+    "calories": 450,
+    "macros": { "protein": 20, "carbs": 30, "fat": 25 },
+    "ingredients": [
+      { "item": "Whole grain bread", "amount": "2 slices" },
+      { "item": "Avocado", "amount": "1/2" },
+      { "item": "Eggs", "amount": "2" }
+    ],
+    "instructions": "Toast the bread, mash avocado on top, and add poached or fried eggs."
+  },
+  {
+    "id": "breakfast-02",
+    "mealType": "Breakfast",
+    "category": "Vegan",
+    "name": "Overnight Oats with Berries",
+    "calories": 350,
+    "macros": { "protein": 15, "carbs": 45, "fat": 10 },
+    "ingredients": [
+      { "item": "Rolled oats", "amount": "1/2 cup" },
+      { "item": "Almond milk", "amount": "1 cup" },
+      { "item": "Chia seeds", "amount": "1 tbsp" },
+      { "item": "Mixed berries", "amount": "1/2 cup" }
+    ],
+    "instructions": "Mix oats, milk, and chia seeds in a jar. Let sit overnight. Top with berries."
+  },
+  {
+    "id": "lunch-01",
+    "mealType": "Lunch",
+    "category": "Omnivore",
+    "name": "Grilled Chicken Salad",
+    "calories": 550,
+    "macros": { "protein": 45, "carbs": 15, "fat": 30 },
+    "ingredients": [
+      { "item": "Chicken breast", "amount": "200g" },
+      { "item": "Mixed greens", "amount": "2 cups" },
+      { "item": "Olive oil & Lemon dressing", "amount": "2 tbsp" },
+      { "item": "Feta cheese", "amount": "30g" }
+    ],
+    "instructions": "Grill chicken breast. Toss with mixed greens, feta, and dressing."
+  },
+  {
+    "id": "lunch-02",
+    "mealType": "Lunch",
+    "category": "Vegan",
+    "name": "Quinoa and Chickpea Bowl",
+    "calories": 480,
+    "macros": { "protein": 20, "carbs": 60, "fat": 18 },
+    "ingredients": [
+      { "item": "Quinoa", "amount": "1 cup cooked" },
+      { "item": "Chickpeas", "amount": "1/2 cup" },
+      { "item": "Spinach", "amount": "1 cup" },
+      { "item": "Tahini dressing", "amount": "2 tbsp" }
+    ],
+    "instructions": "Combine cooked quinoa, chickpeas, and spinach. Top with tahini dressing."
+  },
+  {
+    "id": "dinner-01",
+    "mealType": "Dinner",
+    "category": "Omnivore",
+    "name": "Baked Salmon with Asparagus",
+    "calories": 600,
+    "macros": { "protein": 40, "carbs": 20, "fat": 35 },
+    "ingredients": [
+      { "item": "Salmon fillet", "amount": "200g" },
+      { "item": "Asparagus", "amount": "1 bunch" },
+      { "item": "Olive oil", "amount": "1 tbsp" },
+      { "item": "Brown rice", "amount": "1/2 cup cooked" }
+    ],
+    "instructions": "Season salmon and asparagus with olive oil and lemon. Bake at 400F for 15-20 mins. Serve with brown rice."
+  },
+  {
+    "id": "dinner-02",
+    "mealType": "Dinner",
+    "category": "Vegan",
+    "name": "Tofu Stir-Fry",
+    "calories": 500,
+    "macros": { "protein": 30, "carbs": 40, "fat": 20 },
+    "ingredients": [
+      { "item": "Extra firm tofu", "amount": "200g" },
+      { "item": "Broccoli, Carrots, Bell Pepper", "amount": "2 cups" },
+      { "item": "Soy sauce", "amount": "2 tbsp" },
+      { "item": "Sesame oil", "amount": "1 tbsp" },
+      { "item": "Brown rice", "amount": "1/2 cup cooked" }
+    ],
+    "instructions": "Sauté tofu and vegetables in sesame oil. Add soy sauce and simmer. Serve with brown rice."
+  },
+  {
+    "id": "snack-01",
+    "mealType": "Snack",
+    "category": "Omnivore",
+    "name": "Greek Yogurt with Almonds",
+    "calories": 200,
+    "macros": { "protein": 15, "carbs": 10, "fat": 10 },
+    "ingredients": [
+      { "item": "Greek yogurt", "amount": "1 cup" },
+      { "item": "Almonds", "amount": "10" }
+    ],
+    "instructions": "Mix almonds into the yogurt."
+  },
+  {
+    "id": "snack-02",
+    "mealType": "Snack",
+    "category": "Vegan",
+    "name": "Apple Slices with Peanut Butter",
+    "calories": 250,
+    "macros": { "protein": 8, "carbs": 25, "fat": 15 },
+    "ingredients": [
+      { "item": "Apple", "amount": "1 medium" },
+      { "item": "Peanut butter", "amount": "2 tbsp" }
+    ],
+    "instructions": "Slice apple and serve with peanut butter."
+  }
+]
